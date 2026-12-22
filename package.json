@@ -53,5 +53,8 @@
         "semi": true,
         "printWidth": 120,
         "singleQuote": true
+    },
+    "overrides": {
+        "vite": "7.3.8"
     }
 }
