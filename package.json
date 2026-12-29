@@ -3,6 +3,7 @@
     "version": "20.0.1",
     "scripts": {
         "start": "ng serve app",
+        "start:profile": "ng serve app --configuration profile --host localhost --port 4200",
         "build:mef-dev": "ng build app --aot --base-href=/ui_kit_demo/",
         "test": "ng test"
     },
@@ -34,6 +35,7 @@
         "@angular/cli": "^20.1.3",
         "@angular/compiler-cli": "^20.1.3",
         "@compodoc/compodoc": "^1.1.19",
+        "@natec/mef-dev-platform-connector": "17.6.0",
         "@types/jasmine": "~3.10.0",
         "@types/node": "^12.11.1",
         "chokidar-cli": "^3.0.0",

@@ -6,6 +6,9 @@
 /out-tsc
 /bazel-out
 
+# Optional localhost UI profile check
+/local/profile.json
+
 # Node
 /node_modules
 npm-debug.log

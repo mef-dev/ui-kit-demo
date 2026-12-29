@@ -81,6 +81,11 @@
               "outputHashing": "all",
               "sourceMap": true
             },
+            "profile": {
+              "main": "src/main.profile.ts",
+              "tsConfig": "tsconfig.profile.json",
+              "optimization": false
+            },
             "development": {
               "optimization": false,
               "extractLicenses": false,
@@ -95,6 +100,9 @@
           "configurations": {
             "production": {
               "buildTarget": "app:build:production"
+            },
+            "profile": {
+              "buildTarget": "app:build:profile"
             },
             "development": {
               "buildTarget": "app:build:development"
